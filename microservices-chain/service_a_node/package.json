@@ -1,0 +1,13 @@
+{
+  "name": "service_a_node",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.5"
+  }
+}

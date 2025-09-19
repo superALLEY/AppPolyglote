@@ -1,0 +1,13 @@
+[package]
+name = "service_b_rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = "0.7"
+tokio = { version = "1.40", features = ["rt-multi-thread", "macros", "full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+time = { version = "0.3", features = ["formatting"] }
+hyper = { version = "0.14", features = ["server"] }  # <-- server feature activée

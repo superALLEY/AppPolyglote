@@ -1,0 +1,1 @@
+C:\Users\moham\OneDrive\Bureau\AppPolyglote\microservices-chain\service_b_rust\target\debug\service_b_rust.exe: C:\Users\moham\OneDrive\Bureau\AppPolyglote\microservices-chain\service_b_rust\src\main.rs
